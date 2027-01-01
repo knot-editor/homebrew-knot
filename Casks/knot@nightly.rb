@@ -1,8 +1,8 @@
 cask "knot@nightly" do
-  version "nightly.20261231.0131"
-  sha256 "4c5789154077c6c0673a8cd283e9070e18c28339cc2567522a0660d2a461366b"
+  version "nightly.20270101.0148"
+  sha256 "487c5d3e0920d262f9fcaa02b958cce2bfd50dd7c12b3c289d38d818a48efe9f"
 
-  url "https://github.com/knot-editor/knot-editor/releases/download/nightly-20261231-0131/Knot-#{version}-macos-arm64.zip"
+  url "https://github.com/knot-editor/knot-editor/releases/download/nightly-20270101-0148/Knot-#{version}-macos-arm64.zip"
   name "Knot"
   desc "Modern text editor inspired by Emacs"
   homepage "https://github.com/knot-editor/knot-editor"
